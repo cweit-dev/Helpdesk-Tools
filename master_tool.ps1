@@ -1,5 +1,5 @@
 # Service Desk Master Console
-# Author: [Your Name]
+# Author: Carl Weitzel
 # Purpose: Interactive menu for common helpdesk tasks with logging capabilities.
 
 # --- CONFIGURATION ---
