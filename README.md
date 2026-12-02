@@ -44,4 +44,4 @@ This repository contains a collection of PowerShell automation scripts designed 
    ```
 
 ---
-Carl Weitzel · IT Support Engineer | Identity & Access • Networking • Security · [weitdev.com](https://weitdev.com)
+Carl Weitzel · IT Support | NOC | Cloud Operations · [weitdev.com](https://weitdev.com)
