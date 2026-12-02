@@ -12,7 +12,7 @@ This repository contains a collection of PowerShell automation scripts designed 
 ### 1. Automated Software Installer
 * **Location:** `onboarding/install_apps.ps1`
 * **Description:** Uses the Windows Package Manager (winget) to silently install standard business applications (Google Chrome, Zoom, Adobe Reader).
-* **Impact:** Reduces software provisioning time by approximately 15 minutes per workstation.
+* **Impact:** Reduces repetitive manual setup.
 
 ### 2. Network Connectivity Fixer
 * **Location:** `maintenance/fix_network.ps1`
